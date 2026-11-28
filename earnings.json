@@ -27,24 +27,24 @@
   ],
   "market_data": {
     "VOO": {
-      "price": "$635.54",
-      "wtd": "-3.41%",
-      "bullish": false
+      "price": "$669.79",
+      "wtd": "+1.66%",
+      "bullish": true
     },
     "QQQM": {
-      "price": "$251.23",
-      "wtd": "-5.42%",
-      "bullish": false
+      "price": "$268.05",
+      "wtd": "+2.68%",
+      "bullish": true
     },
     "BOTZ": {
-      "price": "$27.34",
-      "wtd": "-5.72%",
-      "bullish": false
+      "price": "$30.26",
+      "wtd": "+3.52%",
+      "bullish": true
     },
     "TQQQ": {
-      "price": "$41.20",
-      "wtd": "-15.94%",
-      "bullish": false
+      "price": "$48.85",
+      "wtd": "+7.88%",
+      "bullish": true
     }
   },
   "intel": [
