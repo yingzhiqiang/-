@@ -9,24 +9,24 @@
     "ticker": "NVDA",
     "company": "英伟达",
     "sentiment": "bullish",
-    "summary": "芯片需求持续强劲，作为BOTZ与TQQQ的绝对引擎，继续引领科技股向上突破。"
+    "summary": "AI芯片需求持续狂热，继续充当BOTZ和TQQQ飙升的核心强劲发动机。"
   },
   {
     "ticker": "META",
-    "company": "元宇宙平台",
+    "company": "元宇宙",
     "sentiment": "bullish",
-    "summary": "广告收入强劲且AI广告投放效率提升，为QQQM和TQQQ贡献了优质的盈利支撑。"
+    "summary": "广告主增长与AI效率提升带动盈利爆发，显著提振了QQQM的整体表现。"
   },
   {
     "ticker": "AMZN",
     "company": "亚马逊",
-    "sentiment": "neutral",
-    "summary": "电商增速放缓但AWS云服务回暖，对VOO整体大盘表现构成稳健的中性支撑。"
+    "sentiment": "bullish",
+    "summary": "AWS云增速回暖与零售利润率改善，为VOO和QQQM提供了稳定的上行动能。"
   },
   {
     "ticker": "AAPL",
     "company": "苹果",
     "sentiment": "neutral",
-    "summary": "硬件创新周期面临考验但服务收入稳健，高权重下对VOO和QQQM走势形成横盘对冲。"
+    "summary": "硬件创新周期温和但服务业务稳健，对大盘指数VOO形成稳固防御但缺乏爆发力。"
   }
 ]
