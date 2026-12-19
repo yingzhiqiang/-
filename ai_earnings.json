@@ -3,30 +3,30 @@
     "ticker": "MSFT",
     "company": "微软",
     "sentiment": "bullish",
-    "summary": "云业务与AI变现超预期，巩固了其作为VOO与QQQM核心重仓股的坚实底盘。"
+    "summary": "云业务与AI变现超预期，巩固了其作为VOO与QQQM核心权重股的稳健增长引擎地位。"
   },
   {
     "ticker": "NVDA",
     "company": "英伟达",
     "sentiment": "bullish",
-    "summary": "AI芯片需求持续狂热，继续充当BOTZ和TQQQ飙升的核心强劲发动机。"
+    "summary": "AI芯片需求持续狂热，强劲财报直接引爆BOTZ和TQQQ的上涨动能与市场投机情绪。"
   },
   {
     "ticker": "META",
-    "company": "元宇宙",
+    "company": "元宇宙平台",
     "sentiment": "bullish",
-    "summary": "广告主增长与AI效率提升带动盈利爆发，显著提振了QQQM的整体表现。"
+    "summary": "广告主增长与AI广告投放效率提升显著，对QQQM和TQQQ构成强劲的业绩支撑。"
   },
   {
     "ticker": "AMZN",
     "company": "亚马逊",
-    "sentiment": "bullish",
-    "summary": "AWS云增速回暖与零售利润率改善，为VOO和QQQM提供了稳定的上行动能。"
+    "sentiment": "neutral",
+    "summary": "AWS云增速回暖但零售利润率承压，对VOO走势形成多空交织的震荡影响。"
   },
   {
     "ticker": "AAPL",
     "company": "苹果",
     "sentiment": "neutral",
-    "summary": "硬件创新周期温和但服务业务稳健，对大盘指数VOO形成稳固防御但缺乏爆发力。"
+    "summary": "硬件创新放缓但服务业务稳健，作为VOO和QQQM第一大权重股短期内维持区间震荡。"
   }
 ]
